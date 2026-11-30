@@ -6,7 +6,7 @@
         "email": "hello@mansur.expert",
         "telegram": "itismansur",
         "website": "https://mansur.expert",
-        "summary": "CTO and engineering leader with 15+ years of engineering experience. I lead engineering across multiple teams, covering people, architecture, priorities and product delivery.<br><br>Led six engineering teams with up to 30 direct reports. Hired and developed engineers and team leads, and made staffing decisions. At RioRise, I was responsible for a platform serving 35,000+ concurrent users; at Dengi Vpered, I built three development teams and owned engineering for two core products.<br><br>I remain hands-on: I develop Python backend services, work with Go and distributed systems, and contribute to system design and code reviews. I adapt the balance between management and development to business needs.",
+        "summary": "<p>CTO and engineering leader with 15+ years of engineering experience. I lead engineering across multiple teams, covering people, architecture, priorities and product delivery.</p><p>Led six engineering teams with up to 30 direct reports. Hired and developed engineers and team leads, and made staffing decisions. At RioRise, I was responsible for a platform serving 35,000+ concurrent users; at Dengi Vpered, I built three development teams and owned engineering for two core products.</p><p>I remain hands-on: I develop Python backend services, work with Go and distributed systems, and contribute to system design and code reviews. I adapt the balance between management and development to business needs.</p>",
         "profiles": [
             {
                 "network": "GitHub",
@@ -29,7 +29,7 @@
             "website": "https://riorise.com/",
             "startDate": "04.2025",
             "endDate": "09.2026",
-            "summary": "Responsible for engineering and technical development of an online gaming platform serving 35,000+ concurrent users. Led six engineering teams across backend, game services and infrastructure, with up to 30 direct reports.<br><br><strong>Team leadership and engineering delivery.</strong> Hired and developed engineers and team leads, and made staffing decisions. Established planning, task breakdown, technical coordination across teams and release processes. Combined management with architecture and hands-on development.<br><br><strong>Architecture and platform development.</strong> Led backend modernization and migration of key services to Go. Together with the teams, introduced Kubernetes, CI/CD and observability with Prometheus, Grafana and Sentry. Launched products and services including the store, geolocation and transport services.<br><br><strong>Hands-on development.</strong> Built the entire game store backend using Python, Django, Django Ninja and Celery: catalog, orders, balances, season pass, payment integrations and webhooks. Developed platform services using FastAPI. Wrote a user event ingestion service handling approximately 8,000 events per second through Redpanda and Vector into ClickHouse.<br><br><strong>Scale and results.</strong> During my tenure, the audience and game server fleet doubled, while engineering headcount grew by 1.5–2 times. The platform ran on 70 game servers and 60 bare-metal nodes.",
+            "summary": "<p>Responsible for engineering and technical development of an online gaming platform serving 35,000+ concurrent users. Led six engineering teams across backend, game services and infrastructure, with up to 30 direct reports.</p><p><strong>Team leadership and engineering delivery.</strong> Hired and developed engineers and team leads, and made staffing decisions. Established planning, task breakdown, technical coordination across teams and release processes. Combined management with architecture and hands-on development.</p><p><strong>Architecture and platform development.</strong> Led backend modernization and migration of key services to Go. Together with the teams, introduced Kubernetes, CI/CD and observability with Prometheus, Grafana and Sentry. Launched products and services including the store, geolocation and transport services.</p><p><strong>Hands-on development.</strong> Built the entire game store backend using Python, Django, Django Ninja and Celery: catalog, orders, balances, season pass, payment integrations and webhooks. Developed platform services using FastAPI. Wrote a user event ingestion service handling approximately 8,000 events per second through Redpanda and Vector into ClickHouse.</p><p><strong>Agent-assisted development.</strong> Led the team’s transition to using intelligent agents for development, testing and monitoring. Created shared repository guidelines and instructions, and standardized task briefs and result verification. Established a workflow in which engineers retain responsibility for architecture, code quality and releases.</p><p><strong>Support agents.</strong> Introduced intelligent agents into support workflows, automating some recurring tasks while keeping specialists involved in complex cases.</p><p><strong>Scale and results.</strong> During my tenure, the audience and game server fleet doubled, while engineering headcount grew by 1.5–2 times. The platform ran on 70 game servers and 60 bare-metal nodes.</p>",
             "stack": [
                 "Python / Django / Django Ninja / FastAPI / Celery",
                 "Go",
@@ -46,7 +46,7 @@
             "website": "https://samolet.ru/",
             "startDate": "02.2024",
             "endDate": "03.2025",
-            "summary": "Led development of several internal systems for construction operations tracking and business process automation. As technical lead, owned backend architecture using Python, Django, FastAPI and PostgreSQL.<br><br><strong>Reason for leaving.</strong> Following a department reduction, the company offered a similar role in another division. I chose new challenges outside the company rather than an internal transfer.",
+            "summary": "<p>Led development of several internal systems for construction operations tracking and business process automation. As technical lead, owned backend architecture using Python, Django, FastAPI and PostgreSQL.</p><p><strong>Reason for leaving.</strong> Following a department reduction, the company offered a similar role in another division. I chose new challenges outside the company rather than an internal transfer.</p>",
             "stack": [
                 "Python / Django / FastAPI",
                 "PostgreSQL",
@@ -60,7 +60,7 @@
             "website": "https://dengi-vpered.ru/",
             "startDate": "08.2022",
             "endDate": "01.2024",
-            "summary": "Owned end-to-end engineering for two core products: planning, architecture, teams and releases.<br><br><strong>Teams and processes.</strong> Built and trained three in-house teams of 3–4 developers each. Established development planning and workflows, and introduced CI/CD and Agile practices.<br><br><strong>Architecture and hands-on development.</strong> Designed product architecture and wrote key backend code using Python, Django and FastAPI.<br><br><strong>Result.</strong> Together with the teams, built a B2C MVP from scratch in a few months.<br><br><strong>Reason for leaving.</strong> Left following a reduction in product development.",
+            "summary": "<p>Owned end-to-end engineering for two core products: planning, architecture, teams and releases.</p><p><strong>Teams and processes.</strong> Built and trained three in-house teams of 3–4 developers each. Established development planning and workflows, and introduced CI/CD and Agile practices.</p><p><strong>Architecture and hands-on development.</strong> Designed product architecture and wrote key backend code using Python, Django and FastAPI.</p><p><strong>Result.</strong> Together with the teams, built a B2C MVP from scratch in a few months.</p><p><strong>Reason for leaving.</strong> Left following a reduction in product development.</p>",
             "stack": [
                 "Python / Django / FastAPI",
                 "PostgreSQL / ClickHouse",
@@ -76,7 +76,7 @@
             "website": "",
             "startDate": "2018",
             "endDate": "2022",
-            "summary": "Project work for international clients through a contractor. Worked on backend services, integrations and distributed system architecture.<br><br><strong>DoorDash:</strong> restaurant partner integrations, menu and order synchronization, gateways and microservices using Python and Kotlin.<br><strong>Pearson:</strong> designed and developed microservices for the AIDA learning platform using Python and Go.<br><strong>LSEG:</strong> financial news processing system using Python and AWS, including integration of a currency pair analysis model.<br><strong>AstraZeneca:</strong> architecture of a computer vision system for image recognition in a laboratory environment.<br><strong>Reddit:</strong> designed and implemented three microservices for billing and advertising automation using Python, gRPC and Kubernetes.",
+            "summary": "<p>Project work for international clients through a contractor. Worked on backend services, integrations and distributed system architecture.</p><p><strong>DoorDash:</strong> restaurant partner integrations, menu and order synchronization, gateways and microservices using Python and Kotlin.<br><strong>Pearson:</strong> designed and developed microservices for the AIDA learning platform using Python and Go, including a service for training models with reinforcement learning.<br><strong>LSEG:</strong> financial news processing system using Python and AWS, including integration of a currency pair analysis model.<br><strong>AstraZeneca:</strong> architecture of a computer vision system for image recognition in a laboratory environment.<br><strong>Reddit:</strong> designed and implemented three microservices for billing and advertising automation using Python, gRPC and Kubernetes.</p>",
             "stack": [
                 "Python / Django / Flask / FastAPI",
                 "Go / Gin",
@@ -93,7 +93,7 @@
             "website": "https://tensor.ru/",
             "startDate": "11.2016",
             "endDate": "02.2018",
-            "summary": "Led development of core electronic signature modules in SBIS using Python. Migrated the codebase to a new corporate platform and worked on module performance, stability and ongoing development.",
+            "summary": "<p>Led development of core electronic signature modules in SBIS using Python. Migrated the codebase to a new corporate platform and worked on module performance, stability and ongoing development.</p>",
             "stack": [
                 "Python",
                 "PostgreSQL / SQL",
@@ -106,7 +106,7 @@
             "website": "",
             "startDate": "01.2014",
             "endDate": "09.2016",
-            "summary": "Led a custom software development agency with a team of 15+ developers. Established planning and engineering processes, owned technical architecture and managed client relationships.",
+            "summary": "<p>Led a custom software development agency with a team of 15+ developers. Established planning and engineering processes, owned technical architecture and managed client relationships.</p>",
             "stack": [
                 "Python / Ruby on Rails / PHP",
                 "JavaScript",
@@ -119,7 +119,7 @@
             "website": "https://bars.group",
             "startDate": "09.2011",
             "endDate": "01.2014",
-            "summary": "Progressed from developer to lead and took charge of development and maintenance of the BARS Veterinary product. Developed the Python/Django backend, optimized code and response times, and made it easier to add new functionality.",
+            "summary": "<p>Progressed from developer to lead and took charge of development and maintenance of the BARS Veterinary product. Developed the Python/Django backend, optimized code and response times, and made it easier to add new functionality.</p>",
             "stack": [
                 "Python / Django",
                 "PostgreSQL",
@@ -185,15 +185,6 @@
         {
             "language": "English",
             "fluency": "C2, proficient"
-        }
-    ],
-    "interests": [
-        {
-            "name": "Personal development",
-            "keywords": [
-                "Reading",
-                "Sports"
-            ]
         }
     ]
 }

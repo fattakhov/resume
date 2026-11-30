@@ -79,7 +79,7 @@
   <a class="download-resume" href="/resume.pdf">Download resume PDF · EN</a>
   <section class="about">
     <h3 class="about__title">About</h3>
-    <p>{{&basics.summary}}</p>
+    <div class="about__description">{{&basics.summary}}</div>
   </section>
   <section class="work-experience">
     <h3 class="work-experience__title">Work experience</h3>
@@ -147,19 +147,6 @@
       <div class="education__item__gpa">GPA: {{gpa}}</div>
     </div>
     {{/education}}
-  </section>
-  <section class="interests">
-    <h3 class="interests__title">Interests</h3>
-    <div class="interests__item">
-      {{#interests}}
-        <div class="interests__item__title">{{name}}</div>
-        <ul>
-          {{#keywords}}
-            <li>{{.}}</li>
-          {{/keywords}}
-        </ul>
-      {{/interests}}
-    </div>
   </section>
   <footer>
   </footer>

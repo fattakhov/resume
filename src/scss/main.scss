@@ -304,3 +304,33 @@ section {
         }
     }
 }
+
+
+body { line-height: 1.6; }
+header, section { max-width: 960px; margin-left: auto; margin-right: auto; padding-left: 28px; padding-right: 28px; }
+header { padding-top: 32px; margin-bottom: 64px; }
+h1 { line-height: 1.1; margin-top: 0; }
+h2 { line-height: 1.35; margin-bottom: 28px; }
+header .header__contacts ul { margin: 0 0 24px; }
+header .header__profiles__title { margin-bottom: 10px; }
+header .header__profiles ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 24px; margin: 0; }
+section { margin-top: 48px; margin-bottom: 0; }
+section h3 { line-height: 1.25; margin: 0 0 24px; }
+.about p, .work-experience__item__description p { margin: 0 0 18px; }
+.about p:last-child, .work-experience__item__description p:last-child { margin-bottom: 0; }
+section .work-experience__item { margin-bottom: 40px; }
+section .work-experience__item__title { line-height: 1.4; }
+section .work-experience__item__title span { border: 0; padding: 0; }
+section .work-experience__item + .work-experience__item { border-top: 1px solid var(--border); padding-top: 28px; }
+section .work-experience__item__dates { margin-top: 6px; }
+section .work-experience__item__description { margin: 18px 0; }
+section .work-experience__item__stack ul { margin: 8px 0 0; padding-left: 22px; }
+section .skills__item__title:not(:first-child) { margin-top: 24px; }
+@media (max-width: 480px) {
+    header, section { padding-left: 20px; padding-right: 20px; }
+    header { padding-top: 28px; margin-bottom: 40px; }
+    h1 { font-size: 2.25rem; }
+    section { margin-top: 36px; }
+    section h3 { font-size: 1.3rem; margin-bottom: 20px; }
+    header .header__profiles ul { gap: 8px 16px; }
+}

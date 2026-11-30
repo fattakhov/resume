@@ -79,7 +79,7 @@
   <a class="download-resume" href="/resume.ru.pdf">Скачать резюме PDF · RU</a>
   <section class="about">
     <h3 class="about__title">Обо мне</h3>
-    <p>{{&basics.summary}}</p>
+    <div class="about__description">{{&basics.summary}}</div>
   </section>
   <section class="work-experience">
     <h3 class="work-experience__title">Опыт работы</h3>
@@ -147,19 +147,6 @@
       <div class="education__item__gpa">GPA: {{gpa}}</div>
     </div>
     {{/education}}
-  </section>
-  <section class="interests">
-    <h3 class="interests__title">Интересы</h3>
-    <div class="interests__item">
-      {{#interests}}
-        <div class="interests__item__title">{{name}}</div>
-        <ul>
-          {{#keywords}}
-            <li>{{.}}</li>
-          {{/keywords}}
-        </ul>
-      {{/interests}}
-    </div>
   </section>
   <footer>
   </footer>
